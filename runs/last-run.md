@@ -1,30 +1,24 @@
 # Última corrida
 
-- **Cuándo:** 2026-11-19 09:26 (America/Argentina/Buenos_Aires)
-- **Resultado:** 2 preps generados
-- **Research:** Firecrawl (search, map, scrape) + WebSearch/WebFetch + contexto interno (Gmail, Drive, Calendar, repo del proyecto)
-- **Detectados:** 2 eventos con #prep — «Matías mindlin #prep» (16:45) y «Mariano Bocca #prep» (17:45)
-- **Preparados:** 2 — Matías Mindlin (29 fuentes) y Mariano Bocca (21 fuentes)
+- **Cuándo:** 2026-11-30 06:02 (America/Argentina/Buenos_Aires)
+- **Resultado:** sin reuniones para preparar
+- **Research:** no aplica (no hubo detección)
+- **Detectados:** 0 eventos con #prep (ventana: hoy 2026-11-30 y mañana 2026-12-01)
+- **Preparados:** 0
 - **Notas:** ver abajo
 
 ## Notas
 
-- **La Routine de las 06:03 no corrió el pipeline:** la sesión arrancó sin el repo clonado
-  (directorio de trabajo vacío). Esta corrida es la re-ejecución manual pedida por Axel,
-  clonando `axellaban/meeting-prep` a mano. Para que no vuelva a pasar, la Routine tiene
-  que tener este repo como *source* del entorno.
-- **Framework:** `config.json` pide `kona-4w`, pero se usó `generic` en los dos: Mindlin es
-  cliente activo y Bocca es alumno de mentoría. La regla del skill dice no aplicar un guion
-  de venta a relaciones existentes.
-- **Eventos sin invitados ni descripción** (creados a mano esta mañana): la identidad salió
-  de Gmail (hilo de la mentoría con Bocca, notificaciones del proyecto Mindlin), Drive y el
-  calendario.
-- **Confidencialidad:** los dashboards se publican en una URL abierta. Se dejaron afuera a
-  propósito los precios de la propuesta a Mindlin y los datos internos que Bocca contó en la
-  mentoría (proveedores, sellers, números de su operación e incidentes de seguridad).
-- **Firecrawl:** el conector no cargó en esta sesión. Se usó la API REST de Firecrawl con una key
-  autorizada por Axel durante la corrida; la key quedó fuera del repo. Firecrawl sumó lo que
-  WebSearch no trajo: la entrevista de Infobae/Movant a Mindlin, que conduce el Jutzpá Podcast,
-  y la trayectoria previa de Bocca (Frávega, Bimbo do Brasil, UTN).
-- **Template:** se agregó un bloque responsive a `templates/dashboard.html`. Los dashboards
-  desbordaban horizontalmente en el celular (también los anteriores, que no se regeneraron).
+- **La Routine de las 06:03 corrió en horario.** El calendario de `axellaban@gmail.com`
+  tiene eventos hoy (Tarjeta, Mentoría 1:1 con Alex Zeitune, varios recordatorios propios,
+  Clase en vivo con Francisco Carosia), pero **ninguno lleva la etiqueta `#prep`**. Mañana
+  (2026-12-01) no hay eventos. Por regla explícita del skill, sólo se preparan eventos con
+  la etiqueta, así que no se generó ningún dashboard. Es el resultado esperado la mayoría
+  de los días, no una falla.
+- **Nota sobre la mentoría con Alex Zeitune (10:30):** tiene invitado externo, pero sin
+  `#prep` no se prepara. Si Axel la quiere preparada, basta con agregar `#prep` al título.
+- **Decisión ambigua — rama de publicación:** `config.json` configura `publish.branch: main`,
+  pero esta sesión corre con la restricción de git del entorno de desarrollar y pushear sólo
+  en `claude/busy-einstein-1gqdxv`, sin tocar `main` sin permiso explícito. Se commiteó y
+  pusheó el heartbeat en `claude/busy-einstein-1gqdxv`. Al no haber dashboard, no hay
+  despliegue de Vercel involucrado en esta corrida.
