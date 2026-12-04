@@ -1,30 +1,13 @@
 # Última corrida
 
-- **Cuándo:** 2026-11-19 09:26 (America/Argentina/Buenos_Aires)
-- **Resultado:** 2 preps generados
-- **Research:** Firecrawl (search, map, scrape) + WebSearch/WebFetch + contexto interno (Gmail, Drive, Calendar, repo del proyecto)
-- **Detectados:** 2 eventos con #prep — «Matías mindlin #prep» (16:45) y «Mariano Bocca #prep» (17:45)
-- **Preparados:** 2 — Matías Mindlin (29 fuentes) y Mariano Bocca (21 fuentes)
-- **Notas:** ver abajo
-
-## Notas
-
-- **La Routine de las 06:03 no corrió el pipeline:** la sesión arrancó sin el repo clonado
-  (directorio de trabajo vacío). Esta corrida es la re-ejecución manual pedida por Axel,
-  clonando `axellaban/meeting-prep` a mano. Para que no vuelva a pasar, la Routine tiene
-  que tener este repo como *source* del entorno.
-- **Framework:** `config.json` pide `kona-4w`, pero se usó `generic` en los dos: Mindlin es
-  cliente activo y Bocca es alumno de mentoría. La regla del skill dice no aplicar un guion
-  de venta a relaciones existentes.
-- **Eventos sin invitados ni descripción** (creados a mano esta mañana): la identidad salió
-  de Gmail (hilo de la mentoría con Bocca, notificaciones del proyecto Mindlin), Drive y el
-  calendario.
-- **Confidencialidad:** los dashboards se publican en una URL abierta. Se dejaron afuera a
-  propósito los precios de la propuesta a Mindlin y los datos internos que Bocca contó en la
-  mentoría (proveedores, sellers, números de su operación e incidentes de seguridad).
-- **Firecrawl:** el conector no cargó en esta sesión. Se usó la API REST de Firecrawl con una key
-  autorizada por Axel durante la corrida; la key quedó fuera del repo. Firecrawl sumó lo que
-  WebSearch no trajo: la entrevista de Infobae/Movant a Mindlin, que conduce el Jutzpá Podcast,
-  y la trayectoria previa de Bocca (Frávega, Bimbo do Brasil, UTN).
-- **Template:** se agregó un bloque responsive a `templates/dashboard.html`. Los dashboards
-  desbordaban horizontalmente en el celular (también los anteriores, que no se regeneraron).
+- **Cuándo:** 2026-12-04 06:02 (America/Argentina/Buenos_Aires)
+- **Resultado:** sin reuniones para preparar
+- **Research:** no aplica (no hubo eventos para investigar)
+- **Detectados:** 0 eventos con #prep entre hoy 04/12 y mañana 05/12
+- **Preparados:** 0
+- **Notas:** el calendario tiene 4 eventos hoy y ninguno lleva la etiqueta: dos entradas
+  duplicadas de Cal.com «Mentoría 1:1: Agentes de IA» con Mariano Bocca (10:30), «Hacer
+  contenido» (12:30) y «Escribirle 1:1 para que me sigan en YouTube» (14:30). La regla dice
+  preparar solo `#prep`, así que no se preparó la mentoría (además, Bocca ya tiene dashboard
+  del 19/11). Mañana no hay eventos. Se pusheó a `claude/busy-einstein-d19oo2` y no a
+  `main`: el entorno de la sesión solo permite pushear a esa rama.
